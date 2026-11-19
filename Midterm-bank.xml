@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <bank xmlns="https://checkit.clontz.org" version="0.2">
-    <title>2412 MC Exam Bank</title>
+    <title>2412 MC Midterm Exam Bank</title>
     <slug>2412-MC</slug>
     <url>https://github.com/agreen-math/2412-exam</url>
     <outcomes>
@@ -12,6 +12,73 @@
                 Evaluate and simplify the difference quotient.
             </description>
         </outcome>
+        <outcome>
+            <title>Transform Square Root</title>
+            <slug>M_C2</slug>
+            <path>outcomes/M_C2</path>
+            <description>
+                Transform the square root function.
+            </description>
+        </outcome>    
+        <outcome>
+            <title>Poly Zeros</title>
+            <slug>M_C3</slug>
+            <path>outcomes/M_C3</path>
+            <description>
+                Analyze the zeros of a polynomial function.
+            </description>
+        </outcome>    
+        <outcome>
+            <title>Poly Equation</title>
+            <slug>M_C4</slug>
+            <path>outcomes/M_C4</path>
+            <description>
+                Solve a polynomial equation.
+            </description>
+        </outcome>    
+        <outcome>
+            <title>Ana Rational</title>
+            <slug>M_C5</slug>
+            <path>outcomes/M_C5</path>
+            <description>
+                Analyze a rational function.
+            </description>
+        </outcome>    
+        <outcome>
+            <title>Transform Exponential</title>
+            <slug>M_C6</slug>
+            <path>outcomes/M_C6</path>
+            <description>
+                Transform exponential functions.
+            </description>
+        </outcome>
+        <outcome>
+            <title>Solve Exponential</title>
+            <slug>M_C7</slug>
+            <path>outcomes/M_C7</path>
+            <description>
+                Solve exponential equations.
+            </description>
+        </outcome>
+        <outcome>
+            <title>Solve Logarithmic</title>
+            <slug>M_C8</slug>
+            <path>outcomes/M_C8</path>
+            <description>
+                Solve logarithmic equations.
+            </description>
+        </outcome>
+        <outcome>
+            <title>Use Logarithmic Properties</title>
+            <slug>M_C9</slug>
+            <path>outcomes/M_C9</path>
+            <description>
+                Use logarithmic properties.
+            </description>
+        </outcome>
+
+
+
         <outcome>
             <title>Graph Log</title>
             <slug>C2</slug>
